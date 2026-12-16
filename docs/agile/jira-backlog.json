@@ -1,0 +1,46 @@
+{
+  "projectKey": "LMS",
+  "projectName": "Centralized MERN Learning Management System",
+  "methodology": "Agile Scrum + Kanban",
+  "columns": ["To Do", "In Progress", "Code Review", "QA", "Done"],
+  "sprints": [
+    {
+      "name": "Sprint 1",
+      "goal": "Monorepo foundation, observability, JWT rotation with reuse detection, RBAC, and frontend auth interceptor",
+      "epics": ["LMS-E1"],
+      "storyKeys": ["LMS-101", "LMS-102", "LMS-103", "LMS-104"]
+    },
+    {
+      "name": "Sprint 2",
+      "goal": "Hierarchical Course/Module/Lesson CRUD, IDOR checks, Cloudinary PDF/image uploads, soft-archive, and Admin governance",
+      "epics": ["LMS-E2"],
+      "storyKeys": ["LMS-201", "LMS-202", "LMS-203", "LMS-204"]
+    },
+    {
+      "name": "Sprint 3",
+      "goal": "Catalog search, idempotent enrollment, Course Player, dynamic progress %, Lesson Q&A, Server-graded Quizzes, PDFKit Certificates, and Recharts Analytics",
+      "epics": ["LMS-E3", "LMS-E4"],
+      "storyKeys": ["LMS-301", "LMS-302", "LMS-303", "LMS-401", "LMS-402", "LMS-403"]
+    },
+    {
+      "name": "Sprint 4",
+      "goal": "Comprehensive automated tests, GitHub Actions CI, seed script, and Atlas/Render/Vercel deployment runbook",
+      "epics": ["LMS-E5"],
+      "storyKeys": ["LMS-501", "LMS-502"]
+    }
+  ],
+  "definitionOfReady": [
+    "Story uses As a / I want / So that format",
+    "Acceptance criteria written in Given / When / Then",
+    "Story points estimated (Fibonacci)",
+    "RBAC, IDOR, and validation constraints identified",
+    "API/UI test subtasks attached"
+  ],
+  "definitionOfDone": [
+    "All Given/When/Then acceptance criteria verified",
+    "Zod validation + sanitization + RBAC/IDOR checks enforced",
+    "Jest/Supertest & Vitest tests passing",
+    "ESLint & Vite production build green",
+    "PR checklist reviewed with Jira key"
+  ]
+}
