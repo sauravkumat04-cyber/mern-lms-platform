@@ -12,12 +12,12 @@
 3. Set `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET` on Render.
 
 ## 3. Render Deployment (`/server`)
-1. Create a **New Web Service** connected to your public GitHub repository.
+1. Create a **New Web Service** (or **New Blueprint** using `render.yaml` in the repo root) connected to your public GitHub repository.
 2. Set **Root Directory** to `server`.
 3. **Build Command:** `npm install`
 4. **Start Command:** `npm start`
 5. **Health Check Path:** `/api/health`
-6. Set Environment Variables:
+6. Set Environment Variables (if using `render.yaml`, `JWT_ACCESS_SECRET` and `JWT_REFRESH_SECRET` are auto-generated):
    - `NODE_ENV=production`
    - `PORT=10000`
    - `MONGO_URI=<your-atlas-uri>`
